@@ -1,0 +1,43 @@
+{
+  "dataset_info": {
+    "description": "Public Street Scene Object & Attribute Annotation Sample",
+    "annotator_role": "Computer Vision & QA Specialist",
+    "format": "COCO-Style Custom Schema"
+  },
+  "image": {
+    "file_name": "street_intersection_01.jpg",
+    "width": 1920,
+    "height": 1080
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "category": "pedestrian",
+      "bbox": [412, 520, 95, 240],
+      "attributes": {
+        "pose": "walking",
+        "occlusion": "partial_under_25_percent",
+        "carrying_object": true
+      }
+    },
+    {
+      "id": 2,
+      "category": "vehicle_motorcycle",
+      "bbox": [780, 610, 160, 135],
+      "attributes": {
+        "motion_state": "moving",
+        "rider_helmet": true,
+        "occlusion": "none"
+      }
+    },
+    {
+      "id": 3,
+      "category": "traffic_sign",
+      "bbox": [1120, 210, 65, 65],
+      "attributes": {
+        "sign_type": "pedestrian_crossing",
+        "visibility": "clear"
+      }
+    }
+  ]
+}
